@@ -81,5 +81,11 @@
     "icon": "fa-solid fa-link",
     "url": "https://u.cisco.com/",
     "action": "newtab"
+  },
+  {
+    "label": "Software Central - License Tools",
+    "icon": "fa-solid fa-link",
+    "url": "https://software.cisco.com/",
+    "action": "newtab"
   }
 ]
