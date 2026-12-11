@@ -70,5 +70,11 @@
     "icon": "fa-brands fa-octopus-deploy",
     "url": "https://bccmalcolm:9447/",
     "action": "newtab"
+  },
+  {
+    "label": "CIS Contacts",
+    "icon": "<i class=\"fa-solid fa-address-book\"></i>",
+    "url": "https://baldwincountyalgov.sharepoint.com/sites/CisHub/Lists/CisContactInformation/AllItems.aspx",
+    "action": "newtab"
   }
 ]
