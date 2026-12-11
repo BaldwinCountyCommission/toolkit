@@ -73,7 +73,7 @@
   },
   {
     "label": "CIS Contacts",
-    "icon": "<i class=\"fa-solid fa-address-book\"></i>",
+    "icon": "fa-solid fa-address-book",
     "url": "https://baldwincountyalgov.sharepoint.com/sites/CisHub/Lists/CisContactInformation/AllItems.aspx",
     "action": "newtab"
   }
